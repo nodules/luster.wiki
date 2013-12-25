@@ -1,0 +1,2 @@
+* [luster-log-file](https://github.com/nodules/luster-log-file) — stream `stdout` and `stderr` of the master and workers to timestamped text files.
+* [luster-guard](https://github.com/nodules/luster-guard) — reload workers on changes in the sources.
