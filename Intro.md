@@ -67,7 +67,7 @@ master.registerRemoteCommand('pong', function(sender, state) {
     console.log('worker %s is %s', sender.wid, state);
 }).remoteCallToAll('ping');
 
-worker. registerRemoteCommand('ping', function(sender) {
+worker.registerRemoteCommand('ping', function(sender) {
     sender.remoteCall('pong', 'alive');
 });
 ```
@@ -85,7 +85,7 @@ MyMaster.configure(config).run();
 
 * Queues
 * Multiple masters in the one process
-* What ever you want!
+* Whatever you want!
 
 ## Summary
 
@@ -95,12 +95,7 @@ MyMaster.configure(config).run();
 * Write an extension and distribute it as a Node.js module.
 * Compose you own master to orchestrate complex apps.
 
-## Where to get?
-
-* Package in the NPM repository: [http://npm.im/luster](http://npm.im/luster)
-* Sources on the GitHub: [https://github.com/nodules/luster](https://github.com/nodules/luster)
-
 ## Any questions?
 
 * Read the docs in the [README](https://github.com/nodules/luster) and JSDoc in the sources.
-* Ask in the GitHub [issues](https://github.com/nodules/luster/issues) or send an e-mail to [kaero@yandex-team.ru](mailto:kaero@yandex-team.ru).
+* Ask in the GitHub [issues](https://github.com/nodules/luster/issues).
