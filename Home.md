@@ -1,6 +1,6 @@
 #### Documentation
  * Installation and configuration are fully described in the [README](/nodules/luster/blob/master/README.md).
- * [Some intro about the core features](Intro) extracted from slides.
+ * [Some intro about the core features](Intro) (extracted from slides).
 
 #### [List of the extensions](Extensions)
 
